@@ -1,0 +1,16 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+
+# Optional Terraform files
+crash.log
+crash.*.log
+
+# Node
+node_modules/
+
+# Environment/secrets
+.env
+.env.*
